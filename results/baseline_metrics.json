@@ -1,0 +1,12 @@
+{
+  "dataset_users": 50000,
+  "dataset_outfits": 14926,
+  "dataset_items": 28403,
+  "HR@10": 0.7065,
+  "Precision@10": 0.0733,
+  "Recall@10": 0.6969,
+  "NDCG@10": 0.4319,
+  "Rec_AUC": 0.8372,
+  "Compat_Accuracy": 0.9598,
+  "Compat_AUC": 0.8919
+}
