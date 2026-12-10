@@ -1,0 +1,6 @@
+Model,Std_Compat_Acc,Std_Compat_AUC,Hard_Compat_Acc,Hard_Compat_AUC,Hard_Mean_Margin
+Baseline FGAT (Concat),0.9598,0.8919,0.8429,0.7412,1.8026
+FGAT + I->T Cross-Attn,0.9424,0.8846,0.8457,0.7591,2.0608
+FGAT + T->I Cross-Attn,0.9437,0.8653,0.8287,0.7269,1.8434
+FGAT + Bidir Cross-Attn,0.9538,0.8956,0.8421,0.7433,1.8447
+FGAT + Bidir + Gated,0.9498,0.8818,0.836,0.7518,1.9763

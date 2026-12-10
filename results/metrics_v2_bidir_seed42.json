@@ -1,0 +1,14 @@
+{
+  "version": "v2_residual",
+  "variant": "bidir",
+  "seed": 42,
+  "best_epoch": 17,
+  "best_val_loss": 0.5117,
+  "HR@10": 0.7164,
+  "Precision@10": 0.0744,
+  "Recall@10": 0.7071,
+  "NDCG@10": 0.4415,
+  "Rec_AUC": 0.8415,
+  "Compat_Accuracy": 0.9535,
+  "Compat_AUC": 0.8956
+}
