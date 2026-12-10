@@ -97,14 +97,14 @@ The Streamlit application (`app/app.py`) includes:
 git clone <your-repo-url>
 cd "DL Project"
 
-# 2. Create a virtual environment and install dependencies
-python -m venv venv
+# 2. Create a virtual environment and install dependencies using uv
+uv venv
 # Windows:
-venv\Scripts\activate
+.venv\Scripts\activate
 # Linux/macOS:
-# source venv/bin/activate
+# source .venv/bin/activate
 
-pip install -r requirements.txt
+uv pip install -r requirements.txt
 
 # 3. Launch the Streamlit demo
 streamlit run app/app.py
